@@ -11,7 +11,7 @@ A comprehensive desktop application for chefs to manage recipes, scan dishes, an
 ## Installation
 
 ### Prerequisites
-- Python 3.8 or higher
+- Python 3.11 or higher
 - pip (Python package manager)
 
 ### Setup

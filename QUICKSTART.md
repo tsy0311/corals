@@ -2,7 +2,7 @@
 
 ## Running the Application
 
-1. **Install Python 3.8+** if you haven't already
+1. **Install Python 3.11+** if you haven't already
 
 2. **Install dependencies:**
    ```bash
